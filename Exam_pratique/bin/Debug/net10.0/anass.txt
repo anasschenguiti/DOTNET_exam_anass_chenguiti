@@ -1,0 +1,2 @@
+Type;ID;Titre;Auteur;Annee;ProprieteSpecifique
+Livre;6a3addee-1c27-4676-ba3d-2fa2144b0113;anass;anass;2025;10

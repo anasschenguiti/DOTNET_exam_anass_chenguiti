@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ansac\\source\\repos\\Exam_pratique\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{137EBD89-9021-F4A9-9B8A-951037B47C9A}|Exam_pratique\\Exam_pratique.csproj|c:\\users\\ansac\\source\\repos\\exam_pratique\\exam_pratique\\bibliotheque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{137EBD89-9021-F4A9-9B8A-951037B47C9A}|Exam_pratique\\Exam_pratique.csproj|solutionrelative:exam_pratique\\bibliotheque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{137EBD89-9021-F4A9-9B8A-951037B47C9A}|Exam_pratique\\Exam_pratique.csproj|c:\\users\\ansac\\source\\repos\\exam_pratique\\exam_pratique\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{137EBD89-9021-F4A9-9B8A-951037B47C9A}|Exam_pratique\\Exam_pratique.csproj|solutionrelative:exam_pratique\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{137EBD89-9021-F4A9-9B8A-951037B47C9A}|Exam_pratique\\Exam_pratique.csproj|c:\\users\\ansac\\source\\repos\\exam_pratique\\exam_pratique\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{137EBD89-9021-F4A9-9B8A-951037B47C9A}|Exam_pratique\\Exam_pratique.csproj|solutionrelative:exam_pratique\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{137EBD89-9021-F4A9-9B8A-951037B47C9A}|Exam_pratique\\Exam_pratique.csproj|c:\\users\\ansac\\source\\repos\\exam_pratique\\exam_pratique\\livre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{137EBD89-9021-F4A9-9B8A-951037B47C9A}|Exam_pratique\\Exam_pratique.csproj|solutionrelative:exam_pratique\\livre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{137EBD89-9021-F4A9-9B8A-951037B47C9A}|Exam_pratique\\Exam_pratique.csproj|c:\\users\\ansac\\source\\repos\\exam_pratique\\exam_pratique\\magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{137EBD89-9021-F4A9-9B8A-951037B47C9A}|Exam_pratique\\Exam_pratique.csproj|solutionrelative:exam_pratique\\magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{137EBD89-9021-F4A9-9B8A-951037B47C9A}|Exam_pratique\\Exam_pratique.csproj|c:\\users\\ansac\\source\\repos\\exam_pratique\\exam_pratique\\documentpdf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{137EBD89-9021-F4A9-9B8A-951037B47C9A}|Exam_pratique\\Exam_pratique.csproj|solutionrelative:exam_pratique\\documentpdf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{137EBD89-9021-F4A9-9B8A-951037B47C9A}|Exam_pratique\\Exam_pratique.csproj|c:\\users\\ansac\\source\\repos\\exam_pratique\\exam_pratique\\documentnontrouveexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{137EBD89-9021-F4A9-9B8A-951037B47C9A}|Exam_pratique\\Exam_pratique.csproj|solutionrelative:exam_pratique\\documentnontrouveexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DocumentNonTrouveException.cs",
+              "DocumentMoniker": "C:\\Users\\ansac\\source\\repos\\Exam_pratique\\Exam_pratique\\DocumentNonTrouveException.cs",
+              "RelativeDocumentMoniker": "Exam_pratique\\DocumentNonTrouveException.cs",
+              "ToolTip": "C:\\Users\\ansac\\source\\repos\\Exam_pratique\\Exam_pratique\\DocumentNonTrouveException.cs",
+              "RelativeToolTip": "Exam_pratique\\DocumentNonTrouveException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T17:28:44.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Bibliotheque.cs",
+              "DocumentMoniker": "C:\\Users\\ansac\\source\\repos\\Exam_pratique\\Exam_pratique\\Bibliotheque.cs",
+              "RelativeDocumentMoniker": "Exam_pratique\\Bibliotheque.cs",
+              "ToolTip": "C:\\Users\\ansac\\source\\repos\\Exam_pratique\\Exam_pratique\\Bibliotheque.cs",
+              "RelativeToolTip": "Exam_pratique\\Bibliotheque.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAuwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T17:06:22.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DocumentPDF.cs",
+              "DocumentMoniker": "C:\\Users\\ansac\\source\\repos\\Exam_pratique\\Exam_pratique\\DocumentPDF.cs",
+              "RelativeDocumentMoniker": "Exam_pratique\\DocumentPDF.cs",
+              "ToolTip": "C:\\Users\\ansac\\source\\repos\\Exam_pratique\\Exam_pratique\\DocumentPDF.cs",
+              "RelativeToolTip": "Exam_pratique\\DocumentPDF.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T16:49:40.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Magazine.cs",
+              "DocumentMoniker": "C:\\Users\\ansac\\source\\repos\\Exam_pratique\\Exam_pratique\\Magazine.cs",
+              "RelativeDocumentMoniker": "Exam_pratique\\Magazine.cs",
+              "ToolTip": "C:\\Users\\ansac\\source\\repos\\Exam_pratique\\Exam_pratique\\Magazine.cs",
+              "RelativeToolTip": "Exam_pratique\\Magazine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T16:43:28.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Livre.cs",
+              "DocumentMoniker": "C:\\Users\\ansac\\source\\repos\\Exam_pratique\\Exam_pratique\\Livre.cs",
+              "RelativeDocumentMoniker": "Exam_pratique\\Livre.cs",
+              "ToolTip": "C:\\Users\\ansac\\source\\repos\\Exam_pratique\\Exam_pratique\\Livre.cs",
+              "RelativeToolTip": "Exam_pratique\\Livre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T16:36:24.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Document.cs",
+              "DocumentMoniker": "C:\\Users\\ansac\\source\\repos\\Exam_pratique\\Exam_pratique\\Document.cs",
+              "RelativeDocumentMoniker": "Exam_pratique\\Document.cs",
+              "ToolTip": "C:\\Users\\ansac\\source\\repos\\Exam_pratique\\Exam_pratique\\Document.cs",
+              "RelativeToolTip": "Exam_pratique\\Document.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T15:52:01.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ansac\\source\\repos\\Exam_pratique\\Exam_pratique\\Program.cs",
+              "RelativeDocumentMoniker": "Exam_pratique\\Program.cs",
+              "ToolTip": "C:\\Users\\ansac\\source\\repos\\Exam_pratique\\Exam_pratique\\Program.cs",
+              "RelativeToolTip": "Exam_pratique\\Program.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAADwv4UAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T15:49:36.76Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\Users\ansac\source\repos\Exam_pratique\Exam_pratique\bin\Debug\net10.0\Exam_pratique.exe
+C:\Users\ansac\source\repos\Exam_pratique\Exam_pratique\bin\Debug\net10.0\Exam_pratique.deps.json
+C:\Users\ansac\source\repos\Exam_pratique\Exam_pratique\bin\Debug\net10.0\Exam_pratique.runtimeconfig.json
+C:\Users\ansac\source\repos\Exam_pratique\Exam_pratique\bin\Debug\net10.0\Exam_pratique.dll
+C:\Users\ansac\source\repos\Exam_pratique\Exam_pratique\bin\Debug\net10.0\Exam_pratique.pdb
+C:\Users\ansac\source\repos\Exam_pratique\Exam_pratique\obj\Debug\net10.0\Exam_pratique.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ansac\source\repos\Exam_pratique\Exam_pratique\obj\Debug\net10.0\Exam_pratique.AssemblyInfoInputs.cache
+C:\Users\ansac\source\repos\Exam_pratique\Exam_pratique\obj\Debug\net10.0\Exam_pratique.AssemblyInfo.cs
+C:\Users\ansac\source\repos\Exam_pratique\Exam_pratique\obj\Debug\net10.0\Exam_pratique.csproj.CoreCompileInputs.cache
+C:\Users\ansac\source\repos\Exam_pratique\Exam_pratique\obj\Debug\net10.0\Exam_pratique.dll
+C:\Users\ansac\source\repos\Exam_pratique\Exam_pratique\obj\Debug\net10.0\refint\Exam_pratique.dll
+C:\Users\ansac\source\repos\Exam_pratique\Exam_pratique\obj\Debug\net10.0\Exam_pratique.pdb
+C:\Users\ansac\source\repos\Exam_pratique\Exam_pratique\obj\Debug\net10.0\Exam_pratique.genruntimeconfig.cache
+C:\Users\ansac\source\repos\Exam_pratique\Exam_pratique\obj\Debug\net10.0\ref\Exam_pratique.dll
